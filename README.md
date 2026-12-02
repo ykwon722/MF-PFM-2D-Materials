@@ -6,7 +6,7 @@ MATLAB implementation of the multi-flake phase-field model described in:
 
 Muhammad Hassaan Ali, Won-Kyu Lee, and Yongwoo Kwon
 
-*RSC Advances* (manuscript under revision)
+RSC Advances (2026): https://doi.org/10.1039/d6ra09623a
 
 ## Overview
 
